@@ -1,0 +1,9 @@
+# Archivos del sistema y editores
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+.env
